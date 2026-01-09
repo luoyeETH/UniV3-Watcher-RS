@@ -1,0 +1,18 @@
+[package]
+name = "univ3-watcher-rs"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+tokio = { version = "1.37", features = ["rt-multi-thread", "macros", "time", "signal"] }
+alloy = { version = "0.7", features = ["providers", "rpc", "transport-http", "transport-ws", "sol-types"] }
+serde = { version = "1", features = ["derive"] }
+config = "0.14"
+dotenvy = "0.15"
+tracing = "0.1"
+tracing-subscriber = { version = "0.3", features = ["env-filter", "fmt"] }
+sqlx = { version = "0.7", features = ["runtime-tokio-rustls", "sqlite", "macros", "migrate"] }
+anyhow = "1"
+prometheus = "0.13"
+axum = "0.7"
+futures = "0.3"
